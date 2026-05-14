@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Module8Challenge")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fe7c0127e5d8f1b54d7f64bf4e1a21b3ba488b80")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d4627a33071263ca1e6e99f4c97c3007f32f99ce")]
 [assembly: System.Reflection.AssemblyProductAttribute("Module8Challenge")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Module8Challenge")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
